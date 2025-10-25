@@ -1,0 +1,29 @@
+parlay:
+  legs_min: 4
+  legs_max: 6
+  odds_decimal_min: 1.75
+  odds_decimal_max: 2.25
+  max_legs_per_game: 2
+  allow_sgp: true
+  max_overlap_between_tickets: 2
+
+candidates:
+  price_min_american: -900
+  price_max_american: -450
+  min_edge: 0.03
+  min_prob:
+    legs6: 0.88
+    legs5: 0.86
+    legs4: 0.84
+
+correlation:
+  lambda_penalty: 0.45
+  hard_blocks:
+    - [ "team_alt_minus", "opp_qb_yards_over" ]
+    - [ "qb_yards_over", "wr1_yards_over_same_team" ]
+
+calibration:
+  bins: 15
+
+backtest:
+  entry_cutoff_pt: "09:00"

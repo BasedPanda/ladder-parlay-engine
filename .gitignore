@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Editors/IDE
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Project-specific
+tmp/
+*.db
+*.sqlite3
+sportsbetting.db
+

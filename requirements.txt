@@ -1,0 +1,5 @@
+numpy>=1.26
+scikit-learn>=1.2
+PyYAML>=6.0
+requests>=2.31
+lightgbm>=4.3

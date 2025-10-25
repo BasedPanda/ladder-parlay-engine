@@ -1,0 +1,12 @@
+allowlist:
+  - DraftKings
+  - FanDuel
+  - Caesars
+  - BetMGM
+weights:
+  DraftKings: 1.0
+  FanDuel: 1.0
+  Caesars: 0.8
+  BetMGM: 0.8
+consensus:
+  method: weighted_mean
